@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1130">
+  <meta name="description" content="A heartfelt letter from Arjun to Saniya.">
+  <title>For Meri Jaana — From Arjun ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Hind:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+  <div class="cover" id="cover" role="dialog" aria-modal="true" aria-label="A letter for you" hidden>
+    <p class="eyebrow">SIRF TUMHARE LIYE</p>
+    <h2>Meri Jaana…</h2>
+    <button class="primary-button" type="button" id="openLetter">Mera khat kholo <span>♥</span></button>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#opening" aria-label="Back to beginning">A <span>♥</span> S</a>
+    <div class="topbar-actions">
+      <span class="chapter-indicator" id="chapterIndicator">01 / 07</span>
+      <button class="music-button" id="musicToggle" type="button" aria-label="Play our song">
+        <span class="music-icon">♫</span><span class="music-label">Play our song</span>
+      </button>
+      <audio id="loveSong" src="music/love-song.mp3" preload="auto" autoplay loop></audio>
+    </div>
+  </header>
+
+  <main id="story">
+    <!-- 1. APOLOGY OPENING: photo1.jpg -->
+    <section class="story-section is-active opening-section" id="opening" aria-label="A letter for you">
+      <div class="section-inner opening-layout">
+        <div class="opening-copy">
+          <p class="eyebrow">EK DIL SE LIKHA KHAT • SIRF TUMHARE LIYE</p>
+          <h1>Meri Jaana,<br><em>mujhe maaf kar dena…</em></h1>
+          <p class="lead urdu">Kuch alfaaz dil mein reh jaate hain, kuch galtiyaan aankhon ko jhuka deti hain. Aaj main tumse bina kisi bahaane ke, bas apne dil ki sachchai kehna chahta hoon.</p>
+          <p class="signature">— Tumhara Arjun</p>
+          <button class="primary-button" type="button" data-next>Meri baat sunogi? <span>♥</span></button>
+        </div>
+        <figure class="photo-frame opening-photo">
+          <img src="images/photo1.jpg" alt="A special picture of Saniya" fetchpriority="high">
+          <figcaption>Meri har dua mein tumhara zikr hai.</figcaption>
+        </figure>
+      </div>
+      <span class="section-number">01 / A HEARTFELT APOLOGY</span>
+    </section>
+
+    <!-- 2. THE APOLOGY -->
+    <section class="story-section letter-section" id="apology">
+      <div class="letter-card">
+        <p class="eyebrow">KOI BAHAANA NAHI • SIRF MERI GALTI KA IQRAAR</p>
+        <h2>Mujhe tumhari baat<br><em>khud sunni chahiye thi.</em></h2>
+        <div class="letter-copy urdu">
+          <p>Meri Jaana, maine tumhare baare mein apne dost ki rai sunkar tumhein judge kiya. Mujhe sabse pehle tumhari baat sunni chahiye thi, tum par bharosa karna chahiye tha. Lekin maine aisa nahi kiya — aur is baat ka mujhe dil se afsos hai.</p>
+          <p>Tum mere liye itni ahmiyat rakhti ho, phir bhi us pal maine tumhare jazbaat aur tumhari sachchai ko woh izzat nahi di jiski tum haqdar thi. Main apni galti ko kisi ki baat, gusse ya halaat ke peeche nahi chhupaunga. Galti meri thi.</p>
+          <p>Main yeh nahi keh raha ke tum foran sab bhool jao, ya sirf mere kehne se mujhe maaf kar do. Tumhara dukh apni jagah sach hai. Main bas chahta hoon ke tum jaano: mujhe samajh aa gaya hai ke tumhein sunna, samajhna aur tum par bharosa karna meri zimmedari thi.</p>
+          <p>Main apne lafzon se zyada apne amal se behtar banne ki koshish karunga. Aage kabhi koi baat ho, toh pehle tumse poochunga, tumhari baat sununga — faisla sunane se pehle tumhein samajhne ki koshish karunga.</p>
+        </div>
+        <p class="letter-signoff">Tumhari khushi mere liye zaroori hai.<br><strong>— Arjun</strong></p>
+        <button class="primary-button" type="button" data-next>Aage chalo, meri jaana <span>♡</span></button>
+      </div>
+      <span class="section-number">02 / FROM THE HEART</span>
+    </section>
+
+    <!-- 3. APOLOGY MEMORIES: photo2.jpeg, photo3.jpeg, photo4.png -->
+    <section class="story-section memories-section" id="apology-memories">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">WO LAMHE JO DIL KE QAREEB HAIN</p>
+          <h2>Tumhari yaadein,<br><em>mere dil ka sukoon.</em></h2>
+          <p class="urdu">Har tasveer mein ek ehsaas hai, aur har ehsaas mein tum.</p>
+        </div>
+        <div class="memory-grid">
+          <figure class="photo-frame memory-card memory-one">
+            <img src="images/photo2.jpeg" alt="A cherished memory together" loading="lazy">
+            <figcaption>Woh lamha, jo muskurahat ban gaya.</figcaption>
+          </figure>
+          <figure class="photo-frame memory-card memory-two">
+            <img src="images/photo3.jpeg" alt="Another cherished memory" loading="lazy">
+            <figcaption>Tum ho toh yaadein bhi khoobsurat hain.</figcaption>
+          </figure>
+          <figure class="photo-frame memory-card memory-three">
+            <img src="images/photo4.png" alt="A beautiful memory of Saniya" loading="lazy">
+            <figcaption>Meri duaon ka sabse haseen hissa.</figcaption>
+          </figure>
+        </div>
+        <p class="soft-note urdu">Main in yaadon ko sirf dekhna nahi, inki qadr karna bhi seekhna chahta hoon.</p>
+        <button class="primary-button" type="button" data-next>Ek baat aur kehni hai <span>♥</span></button>
+      </div>
+      <span class="section-number">03 / OUR LITTLE MEMORIES</span>
+    </section>
+
+    <!-- 4. APOLOGY CLOSING: photo5.jpeg -->
+    <section class="story-section closing-section" id="apology-closing">
+      <div class="section-inner closing-layout">
+        <figure class="photo-frame closing-photo">
+          <img src="images/photo5.jpeg" alt="A special photo for Saniya" loading="lazy">
+          <figcaption>Meri nazron mein tumhari jagah hamesha khaas rahegi.</figcaption>
+        </figure>
+        <div class="closing-copy">
+          <p class="eyebrow">BAS ITNI SI GUZARISH</p>
+          <h2>Tumhara dil dukhaya,<br><em>iska mujhe afsos hai.</em></h2>
+          <p class="urdu">Meri Jaana, main tumse mohabbat karta hoon — aur mohabbat sirf kehne ka naam nahi. Ismein sunna, samajhna, izzat dena aur apni galti maan kar khud ko behtar banana bhi hota hai.</p>
+          <p class="urdu">Jab tumhara dil kare, jab tum tayyar ho, tab mujhse baat karna. Main tumhari baat bina beech mein roke sunna chahta hoon. Tum par koi jaldi, koi dabao nahi.</p>
+          <p class="signature">Dil se maafi chahta hoon,<br>Arjun ❤️</p>
+          <button class="primary-button" type="button" data-next>Meri duniya dekho <span>✧</span></button>
+        </div>
+      </div>
+      <span class="section-number">04 / WITH ALL MY SINCERITY</span>
+    </section>
+
+    <!-- 5. ASCII PORTRAIT: source image saniya-ascii.png; rendered as falling particles -->
+    <section class="story-section portrait-section" id="portrait">
+      <div class="portrait-stage" id="portraitStage">
+        <canvas id="asciiCanvas" role="img" aria-label="A portrait of Saniya formed by falling glowing characters"></canvas>
+        <div class="portrait-vignette" aria-hidden="true"></div>
+        <div class="portrait-heading">
+          <p>ARJUN KI TARAF SE • MERI JAANA KE LIYE</p>
+          <h2>Meri Saniya, <span>Meri Duniya</span></h2>
+        </div>
+        <div class="falling-text-layer" id="fallingText" aria-hidden="true">
+          <span>I LOVE MERI SANIYA ❤️</span>
+          <span class="star-chip"><b aria-hidden="true">★</b> ARJUN &amp; SANIYA FOREVER ♾️</span>
+          <span>Meri Jaana ❤️</span>
+          <span>My Beautiful Saniya</span>
+          <span>I Choose You, Always</span>
+          <span>Forever Yours, Arjun</span>
+        </div>
+        <div class="portrait-slot" id="portraitSlot"></div>
+        <div class="portrait-poetry">
+          <p class="eyebrow">TERI AANKHON KE NAAM</p>
+          <h2>Un aankhon mein…</h2>
+          <p class="urdu"><span>Teri aankhon mein shaam ka sukoon bhi hai, subah ki roshni bhi,</span><span>unhein dekhoon toh lagta hai, meri duniya mein kami hi nahi.</span></p>
+          <p class="urdu"><span>Na chaand se misaal doon, na sitaaron se teri tulna karoon,</span><span>teri saadgi hi kaafi hai, main kis kis husn ka zikr karoon.</span></p>
+          <button class="primary-button" type="button" data-next>Ab dil ki ek khwahish hai <span>♡</span></button>
+        </div>
+        <p class="portrait-bottom-hint urdu">Teri aankhon mein meri poori duniya basi hai…</p>
+        <div class="portrait-status" id="portraitStatus">Har zarre mein tumhara aks…</div>
+      </div>
+      <span class="section-number">05 / MADE OF A THOUSAND LITTLE LIGHTS</span>
+    </section>
+
+    <!-- 6. PROPOSAL: photo6.jpeg and photo7.jpg -->
+    <section class="story-section proposal-section" id="proposal">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="eyebrow">EK KHWAHISH • EK SAWAL</p>
+          <h2>Meri har aane wali kahaani mein…<br><em>kya tum rahogi?</em></h2>
+          <p class="urdu">Main tumhare saath sirf khoobsurat din nahi, mushkil din bhi samajhdaari aur mohabbat se jeena chahta hoon.</p>
+        </div>
+        <div class="proposal-grid">
+          <figure class="photo-frame proposal-photo">
+            <img src="images/photo6.jpeg" alt="A favourite picture of Saniya" loading="lazy">
+            <figcaption>Tum meri pasandeeda kahaani ho.</figcaption>
+          </figure>
+          <div class="proposal-message">
+            <p class="urdu">Meri Jaana, tum meri zindagi ki sabse khoobsurat mulaqat ho. Tumhari muskurahat, tumhari masoomiyat, tumhari baatein — har cheez mere dil ke bahut qareeb hai.</p>
+            <p class="urdu">Main tumhein har roz naye tareeqe se chunna chahta hoon: izzat ke saath, wafadari ke saath, aur us mohabbat ke saath jo sirf lafzon mein nahi, roz ke chhote chhote amal mein nazar aaye.</p>
+            <h3>I love you, Meri Saniya. ❤️</h3>
+            <p class="urdu">Kya tum mere saath apna aane wala kal sanwarna chahogi?</p>
+          </div>
+          <figure class="photo-frame proposal-photo proposal-photo-tall">
+            <img src="images/photo7.jpg" alt="A lovely memory of Saniya" loading="lazy">
+            <figcaption>Meri har dua ka haseen jawaab.</figcaption>
+          </figure>
+        </div>
+        <button class="primary-button" type="button" data-next>Hamesha ke liye… <span>∞</span></button>
+      </div>
+      <span class="section-number">06 / MY FAVOURITE YES</span>
+    </section>
+
+    <!-- 7. FOREVER: photo8.jpg and photo9.jpeg -->
+    <section class="story-section forever-section" id="forever">
+      <div class="section-inner">
+        <p class="eyebrow">TEEN WADE • DIL SE</p>
+        <h2>Tumse teen waade,<br><em>jo main nibhaana chahta hoon.</em></h2>
+        <div class="promise-list">
+          <article class="promise"><span>01</span><p class="urdu">Main tumhari baat pehle sununga, tumhein samajhne ki koshish karunga — bina jaldi faisla kiye.</p></article>
+          <article class="promise"><span>02</span><p class="urdu">Main tumhari izzat, tumhare jazbaat aur tumhare bharose ki hifazat karunga.</p></article>
+          <article class="promise"><span>03</span><p class="urdu">Main sirf waade nahi karunga; apne roz ke amal se tumhein apni mohabbat ka ehsaas dilaunga.</p></article>
+        </div>
+        <div class="forever-gallery">
+          <figure class="photo-frame">
+            <img src="images/photo8.jpg" alt="A memory to keep forever" loading="lazy">
+            <figcaption>Har safar mein tumhara saath.</figcaption>
+          </figure>
+          <figure class="photo-frame">
+            <img src="images/photo9.jpeg" alt="One more beautiful memory" loading="lazy">
+            <figcaption>Har kal mein tumhari muskurahat.</figcaption>
+          </figure>
+        </div>
+        <div class="final-message">
+          <p class="final-kicker">HAPPY FOREVER, MERI SANIYA</p>
+          <h2>I love you, Meri Jaana. ❤️</h2>
+          <p class="urdu">Agar zindagi mujhe har roz ek hi cheez chunne ka mauqa de,<br>toh main har roz tumhein hi chununga.</p>
+          <p class="final-signature">Forever yours,<br><strong>Arjun</strong> ♾️</p>
+        </div>
+        <button class="text-button" type="button" id="restartStory">Dobara shuru se dekhein ↺</button>
+      </div>
+      <span class="section-number">07 / ARJUN &amp; SANIYA • ALWAYS</span>
+    </section>
+  </main>
+
+  <nav class="story-controls" aria-label="Story navigation">
+    <button id="previousSection" type="button" disabled>← <span>Back</span></button>
+    <div class="progress-track" aria-label="Story progress"><span id="progressFill"></span></div>
+    <button id="nextSection" type="button"><span>Next</span> →</button>
+  </nav>
+
+  <script src="script.js" defer></script>
+  <script src="portrait.js" defer></script>
+</body>
+</html>
